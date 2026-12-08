@@ -1,0 +1,9 @@
+node_modules
+.vercel
+server.js
+test
+scripts
+.env
+.env.local
+*.log
+.DS_Store
